@@ -58,7 +58,12 @@ python main.py --once "My card was declined" --debug
 # Run a scripted conversation
 python main.py --demo
 
-# Optional browser demo (open http://127.0.0.1:8000)
+## Live Demo
+
+Open the browser demo at: **http://127.0.0.1:8000**
+
+The web interface serves at `http://127.0.0.1:8000` and provides a chat UI
+for interacting with the bot. Use `python web_app.py` to start the server.
 python web_app.py
 
 # Run the unit tests
