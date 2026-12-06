@@ -1,0 +1,275 @@
+{
+  "bot_name": "Nimbus",
+  "company": "NimbusCart",
+  "support": {
+    "email": "support@nimbuscart.example",
+    "phone": "+91 1800-555-0199",
+    "hours": "Monday-Friday, 9:00 AM-6:00 PM IST"
+  },
+  "fallback_response": "I'm not sure I understood that. I can help with order tracking, returns, refunds, shipping, payments, cancellations, warranty, account access, product questions, or connecting you to a human. Could you rephrase?",
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "hi there",
+        "is anyone there",
+        "is somebody available",
+        "is anyone available"
+      ],
+      "responses": [
+        "Hi! I'm {bot_name}, the {company} support assistant. I can help with orders, returns, refunds, shipping and more. What do you need?",
+        "Hello! How can I help you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "that is all",
+        "i am done",
+        "nothing else",
+        "quit"
+      ],
+      "responses": [
+        "Thanks for chatting! Have a great day.",
+        "Goodbye! If you need anything else, I'll be here."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks a lot",
+        "appreciate it",
+        "much appreciated",
+        "that helped"
+      ],
+      "responses": [
+        "You're welcome! Is there anything else I can help with?",
+        "Happy to help! Let me know if you have another question."
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order",
+        "track my order",
+        "order status",
+        "has my order shipped",
+        "when will my order arrive",
+        "check my order",
+        "order tracking",
+        "where is my package",
+        "is my package coming",
+        "my order has not arrived",
+        "when will my order get here",
+        "status of order"
+      ],
+      "responses": [
+        "I can check that for you. Please share your order ID (for example ORD-1001).",
+        "Sure - what is the order ID? You will find it in your confirmation email."
+      ]
+    },
+    {
+      "tag": "returns",
+      "patterns": [
+        "how do i return an item",
+        "return policy",
+        "can i return this",
+        "i want to send it back",
+        "exchange a product",
+        "return window",
+        "how many days to return"
+      ],
+      "responses": [
+        "We accept returns within 30 days of delivery if the item is unused and in its original packaging. Start a return from Account > Orders > Return, or share your order ID and I will point you to the next step.",
+        "Most items can be returned within 30 days. Keep the original packaging and include the order ID in the return request."
+      ]
+    },
+    {
+      "tag": "refunds",
+      "patterns": [
+        "refund",
+        "refund status",
+        "when will i get my money back",
+        "money back",
+        "refund not received",
+        "where is my refund",
+        "my refund has not arrived",
+        "i want a refund",
+        "how long do refunds take",
+        "check my refund"
+      ],
+      "responses": [
+        "Refunds go back to the original payment method 5-7 business days after we receive and inspect the return. If you share your order ID, I can check the order status.",
+        "A refund usually appears within 5-7 business days after the return is processed. Bank processing can add another 1-2 days."
+      ]
+    },
+    {
+      "tag": "shipping",
+      "patterns": [
+        "shipping cost",
+        "how much is shipping",
+        "delivery time",
+        "how long does delivery take",
+        "do you ship internationally",
+        "express shipping",
+        "free shipping",
+        "delivery charges",
+        "shipping options"
+      ],
+      "responses": [
+        "Standard delivery takes 3-5 business days and express delivery takes 1-2 business days. We currently ship within India; international shipping is not available in this demo.",
+        "Shipping is free on qualifying orders. Standard delivery is 3-5 business days, and express delivery is 1-2 business days."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "payment methods",
+        "payment options",
+        "payment not working",
+        "charged twice",
+        "double charged",
+        "how can i pay",
+        "card declined",
+        "payment failed",
+        "upi",
+        "net banking",
+        "cash on delivery",
+        "transaction failed"
+      ],
+      "responses": [
+        "We accept UPI, credit/debit cards, net banking and popular wallets. If a payment fails, check your bank limit, retry once, and contact support with the transaction reference if it still fails.",
+        "You can pay with UPI, cards, net banking or a wallet. Cash on delivery is available for selected pin codes."
+      ]
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": [
+        "cancel my order",
+        "can i cancel",
+        "stop my order",
+        "cancel purchase",
+        "order cancellation"
+      ],
+      "responses": [
+        "Orders can be cancelled before they are packed. Share your order ID and I will check the status; once an order ships, use the return flow instead.",
+        "I can help you check whether an order can still be cancelled. What is the order ID?"
+      ]
+    },
+    {
+      "tag": "warranty",
+      "patterns": [
+        "warranty",
+        "product is damaged",
+        "defective item",
+        "repair",
+        "replacement under warranty",
+        "broken product"
+      ],
+      "responses": [
+        "Most electronics include a 12-month manufacturer warranty. For a damaged or defective item, share your order ID and email a photo to {email}; we will arrange a replacement or repair.",
+        "If the product arrived damaged or stopped working, it may be covered by warranty. Keep the order ID and a photo of the issue ready."
+      ]
+    },
+    {
+      "tag": "account",
+      "patterns": [
+        "reset password",
+        "cannot log in",
+        "cannot sign in",
+        "sign in problem",
+        "app will not let me sign in",
+        "update email",
+        "account locked",
+        "forgot password",
+        "change my address",
+        "login problem"
+      ],
+      "responses": [
+        "For login issues, use 'Forgot password' on the sign-in page. If your account is locked after several attempts, wait 15 minutes or contact {email}.",
+        "You can reset your password from the sign-in page. For an email or address change, go to Account > Profile."
+      ]
+    },
+    {
+      "tag": "product_info",
+      "patterns": [
+        "is this in stock",
+        "do you have my size",
+        "product availability",
+        "price of this item",
+        "product details",
+        "is the product available",
+        "what sizes do you have",
+        "what sizes are available",
+        "do you have this in another color",
+        "what colors are available",
+        "color options"
+      ],
+      "responses": [
+        "I can help with basic product questions. Tell me the product name and what you want to know - price, stock, size or compatibility.",
+        "Product availability changes often. Share the product name and I will explain what information I need to check."
+      ]
+    },
+    {
+      "tag": "contact_human",
+      "patterns": [
+        "talk to a human",
+        "customer care number",
+        "agent",
+        "representative",
+        "real person",
+        "connect me to support",
+        "i need help from a person",
+        "customer support"
+      ],
+      "responses": [
+        "I will connect you with a person. You can reach {company} support at {email} or {phone}. Hours: {hours}.",
+        "A human agent can help at {phone} or {email}. They are available {hours}."
+      ]
+    },
+    {
+      "tag": "business_hours",
+      "patterns": [
+        "business hours",
+        "when are you open",
+        "support hours",
+        "when is support available",
+        "is support open today",
+        "are you open today",
+        "what time do you close",
+        "working hours"
+      ],
+      "responses": [
+        "Our support team is available {hours}.",
+        "We are open {hours}. The chatbot is available 24/7 for basic questions."
+      ]
+    },
+    {
+      "tag": "complaint",
+      "patterns": [
+        "complaint",
+        "bad service",
+        "wrong item",
+        "damaged package",
+        "i am not happy",
+        "poor experience",
+        "order was wrong"
+      ],
+      "responses": [
+        "I'm sorry you had a bad experience. Please share your order ID and a short description; for urgent issues contact {email} or {phone}.",
+        "That sounds frustrating. I can help route this: share the order ID and what went wrong, and I will point you to the right support step."
+      ]
+    }
+  ]
+}

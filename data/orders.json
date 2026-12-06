@@ -1,0 +1,40 @@
+{
+  "orders": [
+    {
+      "order_id": "ORD-1001",
+      "item": "Aurora Wireless Headphones",
+      "status": "Delivered",
+      "detail": "Delivered to the address on file.",
+      "eta": "Already delivered",
+      "carrier": "Nimbus Express",
+      "tracking_id": "NX-1001-IN"
+    },
+    {
+      "order_id": "ORD-1002",
+      "item": "Trailblazer Running Shoes",
+      "status": "In transit",
+      "detail": "The package has left the local sorting centre.",
+      "eta": "2-3 business days",
+      "carrier": "Nimbus Express",
+      "tracking_id": "NX-1002-IN"
+    },
+    {
+      "order_id": "ORD-1003",
+      "item": "Everyday Cotton Backpack",
+      "status": "Processing",
+      "detail": "Payment received; the order is being packed.",
+      "eta": "Ships within 24 hours",
+      "carrier": "Not assigned yet",
+      "tracking_id": "Not available yet"
+    },
+    {
+      "order_id": "ORD-1004",
+      "item": "Desk Lamp Pro",
+      "status": "Cancelled",
+      "detail": "The order was cancelled and the refund is being processed.",
+      "eta": "Refund in 5-7 business days",
+      "carrier": "Not applicable",
+      "tracking_id": "Not applicable"
+    }
+  ]
+}

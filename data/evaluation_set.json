@@ -1,0 +1,91 @@
+[
+  {"text": "Hello, can you help me?", "intent": "greeting"},
+  {"text": "Hey there", "intent": "greeting"},
+  {"text": "Good afternoon", "intent": "greeting"},
+  {"text": "Hi, I have a question", "intent": "greeting"},
+  {"text": "Is somebody available?", "intent": "greeting"},
+
+  {"text": "Okay, bye", "intent": "goodbye"},
+  {"text": "That's all for now", "intent": "goodbye"},
+  {"text": "See you later", "intent": "goodbye"},
+  {"text": "I'm done, thanks", "intent": "goodbye"},
+  {"text": "Nothing else, goodbye", "intent": "goodbye"},
+
+  {"text": "Thank you so much", "intent": "thanks"},
+  {"text": "Thanks for the help", "intent": "thanks"},
+  {"text": "That was useful, appreciate it", "intent": "thanks"},
+  {"text": "Great, thanks", "intent": "thanks"},
+  {"text": "Much appreciated", "intent": "thanks"},
+
+  {"text": "Where is my package?", "intent": "order_status"},
+  {"text": "Can you track order ORD-1002?", "intent": "order_status"},
+  {"text": "My order hasn't arrived yet", "intent": "order_status"},
+  {"text": "When will my order get here?", "intent": "order_status"},
+  {"text": "Has my order been shipped?", "intent": "order_status"},
+
+  {"text": "I'd like to return these shoes", "intent": "returns"},
+  {"text": "What is your return window?", "intent": "returns"},
+  {"text": "Can I exchange a product?", "intent": "returns"},
+  {"text": "How do I send something back?", "intent": "returns"},
+  {"text": "Do you accept returns after 20 days?", "intent": "returns"},
+
+  {"text": "Where is my money back?", "intent": "refunds"},
+  {"text": "My refund hasn't arrived", "intent": "refunds"},
+  {"text": "How long do refunds take?", "intent": "refunds"},
+  {"text": "I returned the item, when do I get refunded?", "intent": "refunds"},
+  {"text": "Can you check my refund?", "intent": "refunds"},
+
+  {"text": "How much is delivery?", "intent": "shipping"},
+  {"text": "Do you deliver internationally?", "intent": "shipping"},
+  {"text": "What are the shipping charges?", "intent": "shipping"},
+  {"text": "How fast is express delivery?", "intent": "shipping"},
+  {"text": "Is free shipping available?", "intent": "shipping"},
+
+  {"text": "Can I pay using UPI?", "intent": "payment"},
+  {"text": "My card payment failed", "intent": "payment"},
+  {"text": "What payment options do you have?", "intent": "payment"},
+  {"text": "Is cash on delivery possible?", "intent": "payment"},
+  {"text": "The transaction was declined", "intent": "payment"},
+
+  {"text": "I want to cancel my purchase", "intent": "cancel_order"},
+  {"text": "Can I still cancel?", "intent": "cancel_order"},
+  {"text": "Please stop my order", "intent": "cancel_order"},
+  {"text": "How do I cancel an order?", "intent": "cancel_order"},
+  {"text": "Is cancellation possible after placing the order?", "intent": "cancel_order"},
+
+  {"text": "My headphones are defective", "intent": "warranty"},
+  {"text": "Is there a warranty on this?", "intent": "warranty"},
+  {"text": "The product broke, can it be repaired?", "intent": "warranty"},
+  {"text": "How do I claim warranty?", "intent": "warranty"},
+  {"text": "I received a damaged item", "intent": "warranty"},
+
+  {"text": "I can't sign in", "intent": "account"},
+  {"text": "How do I reset my password?", "intent": "account"},
+  {"text": "My account is locked", "intent": "account"},
+  {"text": "I need to change my email address", "intent": "account"},
+  {"text": "Forgot login details", "intent": "account"},
+
+  {"text": "Is the blue shirt in stock?", "intent": "product_info"},
+  {"text": "What sizes do you have?", "intent": "product_info"},
+  {"text": "Tell me the price of this product", "intent": "product_info"},
+  {"text": "Does this laptop come in another color?", "intent": "product_info"},
+  {"text": "Is this product available?", "intent": "product_info"},
+
+  {"text": "Let me talk to a real person", "intent": "contact_human"},
+  {"text": "Give me the customer care number", "intent": "contact_human"},
+  {"text": "Connect me with an agent", "intent": "contact_human"},
+  {"text": "I need a representative", "intent": "contact_human"},
+  {"text": "Can a human help me?", "intent": "contact_human"},
+
+  {"text": "What time do you close?", "intent": "business_hours"},
+  {"text": "Are you open on Saturday?", "intent": "business_hours"},
+  {"text": "When is support available?", "intent": "business_hours"},
+  {"text": "What are your working hours?", "intent": "business_hours"},
+  {"text": "Is support open today?", "intent": "business_hours"},
+
+  {"text": "I received the wrong item", "intent": "complaint"},
+  {"text": "The package was damaged", "intent": "complaint"},
+  {"text": "This is bad service", "intent": "complaint"},
+  {"text": "I want to file a complaint", "intent": "complaint"},
+  {"text": "My experience was poor", "intent": "complaint"}
+]
